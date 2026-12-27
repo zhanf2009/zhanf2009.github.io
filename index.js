@@ -12,7 +12,7 @@ var SITES = [
 
  
   
-  { name: "私人乐库[本]", url: "./01html/music/index.html",category: "音乐工具" },
+  { name: "私人乐库[本]", url: "./music/index.html",category: "音乐工具" },
   { name: "音乐搜索[本]", url: "./html/music.html",category: "音乐工具" },
   { name: "音乐解析器", url: "https://musicjx.com/", category: "音乐工具" },
   { name: "无损音乐下载", url: "https://flac.music.hi.cn/", category: "音乐工具" },
