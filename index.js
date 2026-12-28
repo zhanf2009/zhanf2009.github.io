@@ -25,6 +25,8 @@ var SITES = [
 
   // 在线工具
   { name: "体育馆公交车停放统计", url: "./html/体育馆车辆统计.html",category: "在线工具" },
+  { name: "568体育馆公交车停放统计", url: "./html/568.html",category: "在线工具" },
+  { name: "575余华岭公交车停放统计", url: "./html/575.html.html",category: "在线工具" },
   { name: "编码转换工具", url: "./code/编码转换工具.html",category: "在线工具" },
   { name: "JSON校验格式化", url: "./code/JSON校验格式化.html",category: "在线工具" },
   
